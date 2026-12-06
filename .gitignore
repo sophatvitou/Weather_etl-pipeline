@@ -1,0 +1,49 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables & Secrets (never commit real secrets; .env.example is the template)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & Data / Docker Volumes
+logs/
+*.log
+airflow_logs/
+data/
+pgdata/
+pgadmin_data/
+kafka_data/
+weather_data/
+*.dump
+*.sql.gz
+
+# Temporary Files
+/tmp/
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
