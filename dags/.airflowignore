@@ -1,0 +1,3 @@
+# Only weather_pipeline.py defines a DAG. Skip the helper package during DAG discovery
+# (it is still importable from the DAG file).
+weather_etl/
