@@ -1,0 +1,7 @@
+# Extra Python packages for the Airflow image (Airflow itself comes from the base image).
+# Installed with the official Airflow 2.9.2 / Python 3.11 constraints file (see Dockerfile).
+pyspark==3.5.0
+requests==2.31.0
+psycopg2-binary==2.9.9
+confluent-kafka==2.4.0
+python-dotenv==1.0.1
